@@ -1,0 +1,22 @@
+[
+  { "id": "lightnings-swift-strike", "name": "Lightning's Swift Strike", "expansion": "base" },
+  { "id": "river-surges-in-sunlight", "name": "River Surges in Sunlight", "expansion": "base" },
+  { "id": "shadows-flicker-like-flame", "name": "Shadows Flicker Like Flame", "expansion": "base" },
+  { "id": "vital-strength-of-the-earth", "name": "Vital Strength of the Earth", "expansion": "base" },
+  { "id": "a-spread-of-rampant-green", "name": "A Spread of Rampant Green", "expansion": "base" },
+  { "id": "thunderspeaker", "name": "Thunderspeaker", "expansion": "base" },
+  { "id": "bringer-of-dreams-and-nightmares", "name": "Bringer of Dreams and Nightmares", "expansion": "base" },
+  { "id": "oceans-hungry-grasp", "name": "Ocean's Hungry Grasp", "expansion": "base" },
+  { "id": "keeper-of-the-forbidden-wilds", "name": "Keeper of the Forbidden Wilds", "expansion": "branch-and-claw" },
+  { "id": "sharp-fangs-behind-the-leaves", "name": "Sharp Fangs Behind the Leaves", "expansion": "branch-and-claw" },
+  { "id": "grinning-trickster-stirs-up-trouble", "name": "Grinning Trickster Stirs Up Trouble", "expansion": "jagged-earth" },
+  { "id": "lure-of-the-deep-wilderness", "name": "Lure of the Deep Wilderness", "expansion": "jagged-earth" },
+  { "id": "many-minds-move-as-one", "name": "Many Minds Move as One", "expansion": "jagged-earth" },
+  { "id": "shifting-memory-of-ages", "name": "Shifting Memory of Ages", "expansion": "jagged-earth" },
+  { "id": "stones-unyielding-defiance", "name": "Stone's Unyielding Defiance", "expansion": "jagged-earth" },
+  { "id": "volcano-looming-high", "name": "Volcano Looming High", "expansion": "jagged-earth" },
+  { "id": "shroud-of-silent-mist", "name": "Shroud of Silent Mist", "expansion": "jagged-earth" },
+  { "id": "vengeance-as-a-burning-plague", "name": "Vengeance as a Burning Plague", "expansion": "jagged-earth" },
+  { "id": "fractured-days-split-the-sky", "name": "Fractured Days Split the Sky", "expansion": "jagged-earth" },
+  { "id": "starlight-seeks-its-form", "name": "Starlight Seeks Its Form", "expansion": "jagged-earth" }
+]

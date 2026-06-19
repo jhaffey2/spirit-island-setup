@@ -1,0 +1,108 @@
+{
+  "2": {
+    "standardPairs": [
+      { "id": "a-b", "boards": ["A", "B"], "expansionsRequired": ["base"] },
+      { "id": "a-c", "boards": ["A", "C"], "expansionsRequired": ["base"] },
+      { "id": "a-d", "boards": ["A", "D"], "expansionsRequired": ["base"] },
+      { "id": "b-c", "boards": ["B", "C"], "expansionsRequired": ["base"] },
+      { "id": "b-d", "boards": ["B", "D"], "expansionsRequired": ["base"] },
+      { "id": "c-d", "boards": ["C", "D"], "expansionsRequired": ["base"] },
+      { "id": "e-a", "boards": ["E", "A"], "expansionsRequired": ["base", "jagged-earth"] },
+      { "id": "e-c", "boards": ["E", "C"], "expansionsRequired": ["base", "jagged-earth"] },
+      { "id": "e-d", "boards": ["E", "D"], "expansionsRequired": ["base", "jagged-earth"] },
+      { "id": "e-f", "boards": ["E", "F"], "expansionsRequired": ["jagged-earth"] },
+      { "id": "f-a", "boards": ["F", "A"], "expansionsRequired": ["base", "jagged-earth"] },
+      { "id": "f-b", "boards": ["F", "B"], "expansionsRequired": ["base", "jagged-earth"] },
+      { "id": "f-c", "boards": ["F", "C"], "expansionsRequired": ["base", "jagged-earth"] }
+    ],
+    "standardLayouts": [
+      {
+        "id": "top-bottom-west-east",
+        "description": "Top and bottom, top board's ocean facing west, bottom board's ocean facing east",
+        "difficulty": 0,
+        "orientation": "top-bottom"
+      },
+      {
+        "id": "top-bottom-east-west",
+        "description": "Top and bottom, top board's ocean facing east, bottom board's ocean facing west",
+        "difficulty": 0.5,
+        "orientation": "top-bottom"
+      },
+      {
+        "id": "side-west-east",
+        "description": "Side by side, left board's ocean facing west, right board's ocean facing east",
+        "difficulty": 0.5,
+        "orientation": "side-by-side"
+      },
+      {
+        "id": "side-north-north",
+        "description": "Side by side, left board's ocean facing north, right board's ocean facing north",
+        "difficulty": 0.25,
+        "orientation": "side-by-side"
+      },
+      {
+        "id": "side-west-north",
+        "description": "Side by side, left board's ocean facing west, right board's ocean facing north",
+        "difficulty": 0.25,
+        "orientation": "side-by-side"
+      },
+      {
+        "id": "side-west-south",
+        "description": "Side by side, left board's ocean facing west, right board's ocean facing south",
+        "difficulty": 0.5,
+        "orientation": "side-by-side"
+      }
+    ],
+    "thematicSetups": [
+      {
+        "id": "west-east",
+        "name": "West & East",
+        "boards": ["West", "East"],
+        "difficulty": 1,
+        "expansionsRequired": ["base"]
+      },
+      {
+        "id": "northwest-northeast",
+        "name": "Northwest & Northeast",
+        "boards": ["Northwest", "Northeast"],
+        "difficulty": 2,
+        "expansionsRequired": ["base"]
+      },
+      {
+        "id": "northwest-west",
+        "name": "Northwest & West",
+        "boards": ["Northwest", "West"],
+        "difficulty": 2,
+        "expansionsRequired": ["base"]
+      },
+      {
+        "id": "northeast-east",
+        "name": "Northeast & East",
+        "boards": ["Northeast", "East"],
+        "difficulty": 2,
+        "expansionsRequired": ["base"]
+      },
+      {
+        "id": "southwest-southeast",
+        "name": "Southwest & Southeast",
+        "boards": ["Southwest", "Southeast"],
+        "difficulty": 2,
+        "expansionsRequired": ["jagged-earth"]
+      },
+      {
+        "id": "southwest-west",
+        "name": "Southwest & West",
+        "boards": ["Southwest", "West"],
+        "difficulty": 2,
+        "expansionsRequired": ["jagged-earth"]
+      },
+      {
+        "id": "southeast-east",
+        "name": "Southeast & East",
+        "boards": ["Southeast", "East"],
+        "difficulty": 2,
+        "expansionsRequired": ["jagged-earth"]
+      }
+    ]
+  }
+}

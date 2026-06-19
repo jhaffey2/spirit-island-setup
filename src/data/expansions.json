@@ -1,0 +1,5 @@
+[
+  { "id": "base", "name": "Base Game", "required": true },
+  { "id": "branch-and-claw", "name": "Branch and Claw", "required": false },
+  { "id": "jagged-earth", "name": "Jagged Earth", "required": false }
+]

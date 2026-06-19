@@ -1,0 +1,12 @@
+[
+  { "id": "blitz", "name": "Blitz", "expansion": "base", "difficulty": 0 },
+  { "id": "guard-the-isles-heart", "name": "Guard the Isle's Heart", "expansion": "base", "difficulty": 0 },
+  { "id": "rituals-of-terror", "name": "Rituals of Terror", "expansion": "base", "difficulty": 3 },
+  { "id": "dahan-insurrection", "name": "Dahan Insurrection", "expansion": "base", "difficulty": 4 },
+  { "id": "powers-long-forgotten", "name": "Powers Long Forgotten", "expansion": "branch-and-claw", "difficulty": 1 },
+  { "id": "ward-the-shores", "name": "Ward the Shores", "expansion": "branch-and-claw", "difficulty": 2 },
+  { "id": "rituals-of-the-destroying-flame", "name": "Rituals of the Destroying Flame", "expansion": "branch-and-claw", "difficulty": 3 },
+  { "id": "elemental-invocation", "name": "Elemental Invocation", "expansion": "jagged-earth", "difficulty": 1 },
+  { "id": "despicable-theft", "name": "Despicable Theft", "expansion": "jagged-earth", "difficulty": 2 },
+  { "id": "the-great-river", "name": "The Great River", "expansion": "jagged-earth", "difficulty": 3 }
+]
